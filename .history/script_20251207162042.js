@@ -1,0 +1,1 @@
+const messages = ["Biko Chere. Anyi na-aru ọrụ na ibe a.", "Veuillez Attendez. Cette page est en cours de construction."]

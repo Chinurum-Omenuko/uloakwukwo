@@ -1,0 +1,1 @@
+const messages = ["Biko Chere. Anyi na-aru ọrụ na ibe a.", "Veuillez Attendez. Cette page est en cours de construction.", "jọwọ duro. iwe yi ni labẹ ikole", "Don Allah jira. wannan shafi yana kan ginawa", "tafadhali subiri. ukurasa huu unaendelea kujengwa", "يرجى الانتظار. هذه الصفحة قيد الإنشاء", "xaaral. ñu ngi tabax xët wii"]

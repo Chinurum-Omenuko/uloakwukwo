@@ -1,0 +1,16 @@
+
+
+const heading = document.getElementById("Heading")
+
+const messages = ["Biko Chere. Anyi na-aru ọrụ na ibe a.", "Veuillez Attendez. Cette page est en cours de construction.", "jọwọ duro. iwe yi ni labẹ ikole", "Don Allah jira. wannan shafi yana kan ginawa", "tafadhali subiri. ukurasa huu unaendelea kujengwa", "يرجى الانتظار. هذه الصفحة قيد الإنشاء", "xaaral. ñu ngi tabax xët wii", "Aguarde. Esta página está em construção.", "Por favor espere. Esta página está en construcción.", "እባክህ ጠብቅ ይህ ገጽ በመገንባት ላይ ነው።", "fadlan sug boggaan wuu socdaa"]
+
+
+function changeText(){
+    heading.innerText = messages[0]
+}
+
+
+// for each second that passes: change index of text, re render text
+
+
+window.setInterval(console.log("hi"), 1000)
